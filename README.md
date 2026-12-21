@@ -20,6 +20,12 @@ Implementasi konsep TOPSIS yang dipakai di NEXTEAM, ditulis terpisah sebagai ref
 > Repo ini berisi **dokumentasi, ide, dan spesifikasi**. Implementasi kode menyusul
 > (lihat roadmap) - jadi jangan berharap bisa langsung dijalankan.
 
+## 📸 Preview
+
+![Preview](./docs/preview-topsis-engine.png)
+
+*Preview UI (mockup desain, bukan tangkapan layar aplikasi berjalan).*
+
 ## Rencana Fitur
 
 - Validasi bobot (total harus 1.00)

@@ -67,7 +67,8 @@ desimal kelima bisa tampak seri dan memakai aturan di atas.
 
 - Panjang array `$benefit` tidak divalidasi terhadap `$weights`; pastikan keduanya sama panjang.
 - Setiap alternatif harus punya jumlah nilai yang sama dengan jumlah kriteria.
-  Baris yang lebih pendek bisa membuat `max()`/`min()` menerima array kosong.
+  Baris yang lebih pendek membuat `max()`/`min()` menerima array kosong dan
+  melempar `ValueError` di PHP 8.
 - Belum ada metode untuk mengambil matriks antara (R dan Y); `rank()` hanya mengembalikan hasil akhir.
 
 ## Checklist sebelum memakai

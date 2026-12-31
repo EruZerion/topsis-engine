@@ -15,7 +15,7 @@
 | Matriks terbobot | `y_ij = (x_ij / pembagi_j) · w_j` | baris 55-62 | normalisasi dan pembobotan digabung |
 | Solusi ideal | benefit: `max`, cost: `min` | baris 64-70 | dihitung dari **Y**, bukan dari R |
 | Anti-ideal | kebalikan ideal | baris 64-70 | |
-| Jarak | `D+ = sqrt(Σ(y_ij − y+_j)²)`, `D−` serupa | baris 72-82 | |
+| Jarak | `D+ = sqrt(Σ(y_ij − y+_j)²)`, `D−` serupa | baris 73-82 | |
 | Preferensi | `Ci = D− / (D+ + D−)` | baris 82 | `0.0` bila penyebut 0 |
 | Pembulatan | 4 desimal | baris 86-88 | dibulatkan **sebelum** pengurutan |
 | Peringkat | urut Ci menurun | baris 93-96 | `usort` stabil di PHP 8 |
@@ -105,7 +105,7 @@ titik ideal dan anti-ideal.
 | --- | --- |
 | Panjang `$benefit` < jumlah bobot | indeks `$this->benefit[$j]` tidak terdefinisi (warning di PHP 8, dianggap `null`/false) |
 | Baris alternatif kurang dari jumlah kriteria | `$this->weights[$j]` tidak terdefinisi untuk kriteria yang hilang |
-| Baris alternatif lebih dari jumlah kriteria | nilai kriteria ekstra tetap diproses dengan bobot tidak terdefinisi |
+| Baris alternatif lebih dari jumlah kriteria | nilai kriteria ekstra tetap diproses dengan `$this->weights[$j]` tidak terdefinisi: warning PHP 8, bobot dianggap `null`, kontribusinya 0 |
 | `$alternatives` kosong | mengembalikan `[]` tanpa error |
 | Semua Ci = 0 | peringkat mengikuti urutan masukan |
 
